@@ -1,0 +1,9 @@
+# Cloudflare Pages already serves /posts/<slug> from posts/<slug>.html.
+# Only normalize the old trailing-slash variants to the canonical extensionless URL.
+/posts/:slug/     /posts/:slug     301
+/category/:slug/  /category/:slug  301
+/latest/          /latest          301
+/about/           /about           301
+/contact/         /contact         301
+/privacy/         /privacy         301
+/terms/           /terms           301
